@@ -1,0 +1,318 @@
+group: global_edr_xdr
+fingerprints:
+  - id: global-cortex-xdr
+    vendor: Palo Alto Networks
+    product: Cortex XDR
+    name_zh: Cortex XDR
+    name_en: Cortex XDR
+    type: XDR
+    deployment: both
+    region: global
+    tags: [paloalto, cortex, xdr, traps]
+    indicators:
+      processes:
+        - value: cyserver.exe
+          confidence: 95
+        - value: cytray.exe
+          confidence: 88
+        - value: CyveraService.exe
+          confidence: 92
+        - value: xdrhealth.exe
+          confidence: 84
+        - value: Traps.exe
+          confidence: 86
+      services:
+        - value: cyvera service
+          confidence: 90
+        - value: CyveraService
+          confidence: 96
+        - value: Traps
+          confidence: 95
+      installed_names:
+        - value: Cortex XDR
+          confidence: 98
+        - value: Traps
+          confidence: 90
+      drivers:
+        - value: CyProtectDrv
+          confidence: 80
+        - value: cyvera.sys
+          confidence: 88
+      paths:
+        - value: Cortex XDR
+          confidence: 70
+  - id: global-microsoft-defender-endpoint
+    vendor: Microsoft
+    product: Microsoft Defender for Endpoint
+    name_zh: Microsoft Defender for Endpoint
+    name_en: Microsoft Defender for Endpoint
+    type: EDR
+    deployment: both
+    region: global
+    tags: [microsoft, mde, edr]
+    indicators:
+      processes:
+        - value: MsSense.exe
+          confidence: 98
+        - value: SenseCncProxy.exe
+          confidence: 92
+        - value: SenseIR.exe
+          confidence: 90
+      services:
+        - value: Sense
+          confidence: 99
+      installed_names:
+        - value: Microsoft Defender for Endpoint
+          confidence: 98
+        - value: Microsoft Defender Endpoint
+          confidence: 95
+      drivers:
+        - value: SenseCE
+          confidence: 80
+        - value: WdBoot.sys
+          confidence: 88
+      paths:
+        - value: Microsoft Defender Advanced Threat Protection
+          confidence: 72
+  - id: global-elastic-endpoint
+    vendor: Elastic
+    product: Elastic Endpoint
+    name_zh: Elastic Endpoint
+    name_en: Elastic Endpoint
+    type: EDR
+    deployment: both
+    region: global
+    tags: [elastic, endpoint, edr]
+    indicators:
+      processes:
+        - value: elastic-endpoint.exe
+          confidence: 98
+        - value: elastic-agent.exe
+          confidence: 86
+      services:
+        - value: ElasticEndpoint
+          confidence: 94
+        - value: elastic-endpoint.service
+          confidence: 96
+      installed_names:
+        - value: Elastic Endpoint
+          confidence: 97
+      drivers:
+        - value: elasticendpoint
+          confidence: 82
+      paths:
+        - value: Elastic/Endpoint
+          confidence: 72
+  - id: global-cybereason
+    vendor: Cybereason
+    product: Cybereason Defense Platform
+    name_zh: Cybereason 防御平台
+    name_en: Cybereason Defense Platform
+    type: EDR
+    deployment: both
+    region: global
+    tags: [cybereason, edr]
+    indicators:
+      processes:
+        - value: CybereasonActiveProbe.exe
+          confidence: 96
+        - value: minionhost.exe
+          confidence: 84
+        - value: ExecutionPreventionSvc.exe
+          confidence: 90
+      services:
+        - value: CybereasonActiveProbe
+          confidence: 96
+      installed_names:
+        - value: Cybereason
+          confidence: 94
+      drivers:
+        - value: CybereasonAV
+          confidence: 78
+      paths:
+        - value: Cybereason
+          confidence: 70
+  - id: global-cisco-secure-endpoint
+    vendor: Cisco
+    product: Cisco Secure Endpoint
+    name_zh: Cisco Secure Endpoint
+    name_en: Cisco Secure Endpoint
+    type: EDR
+    deployment: both
+    region: global
+    tags: [cisco, amp, secure-endpoint, edr]
+    indicators:
+      processes:
+        - value: ciscoamp.exe
+          confidence: 98
+        - value: sfc.exe
+          confidence: 82
+        - value: iptray.exe
+          confidence: 86
+      services:
+        - value: ciscoamp
+          confidence: 98
+        - value: CiscoAMP
+          confidence: 94
+      installed_names:
+        - value: Cisco Secure Endpoint
+          confidence: 96
+        - value: Cisco AMP for Endpoints
+          confidence: 95
+      drivers:
+        - value: amp
+          confidence: 76
+      paths:
+        - value: Cisco AMP
+          confidence: 70
+  - id: global-fireeye-hx
+    vendor: Trellix
+    product: FireEye HX
+    name_zh: FireEye HX
+    name_en: FireEye HX
+    type: EDR
+    deployment: both
+    region: global
+    tags: [fireeye, hx, trellix, edr]
+    indicators:
+      processes:
+        - value: xagt.exe
+          confidence: 96
+        - value: FireEyeHX.exe
+          confidence: 90
+        - value: HXService.exe
+          confidence: 90
+      services:
+        - value: xagt
+          confidence: 96
+        - value: xagtnotif
+          confidence: 92
+        - value: FireEye Endpoint Agent
+          confidence: 90
+      installed_names:
+        - value: FireEye Endpoint Agent
+          confidence: 96
+        - value: Trellix Endpoint Agent
+          confidence: 92
+      drivers:
+        - value: mfehcx64
+          confidence: 80
+        - value: fe_avk.sys
+          confidence: 86
+      paths:
+        - value: FireEye
+          confidence: 70
+  - id: global-deep-instinct
+    vendor: Deep Instinct
+    product: Deep Instinct Agent
+    name_zh: Deep Instinct Agent
+    name_en: Deep Instinct Agent
+    type: EDR
+    deployment: both
+    region: global
+    tags: [deepinstinct, edr]
+    indicators:
+      processes:
+        - value: DPMService.exe
+          confidence: 94
+        - value: DeepInstinct.exe
+          confidence: 95
+        - value: di_service.exe
+          confidence: 84
+      services:
+        - value: DeepInstinct
+          confidence: 95
+        - value: DeepInstinctService
+          confidence: 96
+      installed_names:
+        - value: Deep Instinct Agent
+          confidence: 96
+      drivers:
+        - value: di_filter
+          confidence: 80
+      paths:
+        - value: Deep Instinct
+          confidence: 70
+  - id: global-huntress
+    vendor: Huntress
+    product: Huntress Agent
+    name_zh: Huntress Agent
+    name_en: Huntress Agent
+    type: EDR
+    deployment: both
+    region: global
+    tags: [huntress, edr]
+    indicators:
+      processes:
+        - value: HuntressAgent.exe
+          confidence: 98
+        - value: HuntressUpdater.exe
+          confidence: 84
+      services:
+        - value: HuntressAgent
+          confidence: 98
+      installed_names:
+        - value: Huntress Agent
+          confidence: 97
+      drivers:
+        - value: huntress
+          confidence: 72
+      paths:
+        - value: Huntress
+          confidence: 70
+  - id: global-harfanglab-edr
+    vendor: HarfangLab
+    product: HarfangLab EDR
+    name_zh: HarfangLab EDR
+    name_en: HarfangLab EDR
+    type: EDR
+    deployment: both
+    region: global
+    tags: [harfanglab, edr]
+    indicators:
+      processes:
+        - value: hurukai.exe
+          confidence: 96
+      services:
+        - value: HarfangLab EDR
+          confidence: 96
+      installed_names:
+        - value: HarfangLab EDR
+          confidence: 98
+      drivers: []
+      paths:
+        - value: HarfangLab
+          confidence: 72
+  - id: global-ibm-qradar-edr
+    vendor: IBM
+    product: IBM QRadar EDR
+    name_zh: IBM QRadar EDR
+    name_en: IBM QRadar EDR
+    type: EDR
+    deployment: both
+    region: global
+    tags: [ibm, qradar, edr, reaqta]
+    indicators:
+      processes:
+        - value: reaqta-hive.exe
+          confidence: 96
+        - value: reaqta-honed.exe
+          confidence: 94
+        - value: Hive.exe
+          confidence: 84
+      services:
+        - value: ReaQta-Hive
+          confidence: 96
+        - value: ReaQta
+          confidence: 92
+      installed_names:
+        - value: IBM QRadar EDR
+          confidence: 96
+        - value: ReaQta Hive
+          confidence: 90
+      drivers:
+        - value: reaqta
+          confidence: 78
+      paths:
+        - value: ReaQta
+          confidence: 70

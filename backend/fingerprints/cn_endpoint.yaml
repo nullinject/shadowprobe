@@ -1,0 +1,509 @@
+group: cn_endpoint
+fingerprints:
+  - id: cn-qianxin-tianqing
+    vendor: 奇安信
+    product: 天擎终端安全管理系统
+    name_zh: 奇安信天擎
+    name_en: QiAnXin TianQing Endpoint Security
+    type: EDR
+    deployment: workstation
+    region: cn
+    tags: [qianxin, tianqing, endpoint, edr]
+    indicators:
+      processes:
+        - value: QAXTService.exe
+          confidence: 96
+        - value: QAXTianQing.exe
+          confidence: 96
+        - value: QAXSafeBase.exe
+          confidence: 92
+        - value: QAXTTray.exe
+          confidence: 88
+      services:
+        - value: QAXTSService
+          confidence: 96
+        - value: QAXSafeService
+          confidence: 94
+      installed_names:
+        - value: 天擎终端安全管理系统
+          confidence: 98
+        - value: 奇安信天擎
+          confidence: 96
+        - value: 天擎 EDR
+          confidence: 92
+      drivers:
+        - value: QAXTDrv
+          confidence: 80
+      paths:
+        - value: QAXTS
+          confidence: 72
+        - value: C:/Program Files/QAX/
+          confidence: 84
+  - id: cn-360-enterprise
+    vendor: "360"
+    product: 360企业终端安全
+    name_zh: 360企业终端安全
+    name_en: 360 Enterprise Endpoint Security
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: ["360", endpoint, av]
+    indicators:
+      processes:
+        - value: 360EntClient.exe
+          confidence: 96
+        - value: 360safe.exe
+          confidence: 92
+        - value: ZhuDongFangYu.exe
+          confidence: 88
+        - value: 360tray.exe
+          confidence: 88
+      services:
+        - value: 360EnterpriseService
+          confidence: 96
+        - value: 360RpAV
+          confidence: 94
+      installed_names:
+        - value: 360企业终端安全
+          confidence: 98
+        - value: 360 Total Security for Business
+          confidence: 90
+      drivers:
+        - value: 360Box64
+          confidence: 80
+        - value: 360FsFlt.sys
+          confidence: 86
+      paths:
+        - value: 360EntClient
+          confidence: 72
+  - id: cn-sangfor-edr
+    vendor: 深信服
+    product: 深信服 EDR
+    name_zh: 深信服EDR
+    name_en: Sangfor EDR
+    type: EDR
+    deployment: both
+    region: cn
+    tags: [sangfor, edr]
+    indicators:
+      processes:
+        - value: edr_agent.exe
+          confidence: 96
+        - value: SangforEDR.exe
+          confidence: 96
+        - value: SangforHIPS.exe
+          confidence: 92
+        - value: edr_tray.exe
+          confidence: 84
+      services:
+        - value: SangforEDRAgent
+          confidence: 96
+        - value: SangforEDRService
+          confidence: 96
+      installed_names:
+        - value: 深信服EDR
+          confidence: 98
+        - value: Sangfor EDR
+          confidence: 94
+      drivers:
+        - value: sfedrdrv
+          confidence: 78
+      paths:
+        - value: Sangfor/EDR
+          confidence: 72
+  - id: cn-asiainfo-officescan
+    vendor: 亚信安全
+    product: OfficeScan
+    name_zh: 亚信安全 OfficeScan
+    name_en: AsiaInfo Security OfficeScan
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: [asiainfo, officescan, av]
+    indicators:
+      processes:
+        - value: OfcService.exe
+          confidence: 96
+        - value: PccNTMon.exe
+          confidence: 84
+        - value: NTRtScan.exe
+          confidence: 92
+      services:
+        - value: OfcService
+          confidence: 96
+      installed_names:
+        - value: 亚信安全 OfficeScan
+          confidence: 98
+        - value: OfficeScan Agent
+          confidence: 92
+      drivers:
+        - value: tmactmon
+          confidence: 78
+        - value: TmFilter
+          confidence: 90
+      paths:
+        - value: OfficeScan
+          confidence: 72
+  - id: cn-dbapp-edr
+    vendor: 安恒信息
+    product: 安恒 EDR
+    name_zh: 安恒EDR
+    name_en: DBAPP EDR
+    type: EDR
+    deployment: both
+    region: cn
+    tags: [dbapp, aheng, edr]
+    indicators:
+      processes:
+        - value: DHEdrService.exe
+          confidence: 96
+        - value: DbappEDR.exe
+          confidence: 96
+        - value: DHSafeMain.exe
+          confidence: 84
+      services:
+        - value: DHEdrService
+          confidence: 96
+        - value: DbappEDRService
+          confidence: 96
+      installed_names:
+        - value: 安恒EDR
+          confidence: 98
+        - value: DBAPP EDR
+          confidence: 94
+      drivers:
+        - value: dhedrdrv
+          confidence: 78
+      paths:
+        - value: DBAPP
+          confidence: 72
+  - id: cn-venustech-endpoint
+    vendor: 启明星辰
+    product: 启明星辰终端安全
+    name_zh: 启明星辰终端安全
+    name_en: Venustech Endpoint Security
+    type: EDR
+    deployment: both
+    region: cn
+    tags: [venustech, endpoint, edr]
+    indicators:
+      processes:
+        - value: VenusTech.exe
+          confidence: 96
+      services:
+        - value: VenusTechService
+          confidence: 96
+      installed_names:
+        - value: 启明星辰终端安全
+          confidence: 98
+        - value: Venustech Endpoint
+          confidence: 94
+      drivers: []
+      paths:
+        - value: VenusTech
+          confidence: 72
+  - id: cn-huorong
+    vendor: 火绒
+    product: 火绒安全软件
+    name_zh: 火绒安全
+    name_en: Huorong Security
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: [huorong, av]
+    indicators:
+      processes:
+        - value: HipsDaemon.exe
+          confidence: 96
+        - value: HipsTray.exe
+          confidence: 96
+        - value: wsctrl.exe
+          confidence: 88
+        - value: sysdiag.exe
+          confidence: 84
+      services:
+        - value: Huorong Internet Security Service
+          confidence: 96
+        - value: HipsDaemon
+          confidence: 94
+      installed_names:
+        - value: 火绒安全软件
+          confidence: 98
+        - value: Huorong
+          confidence: 92
+      drivers:
+        - value: HrEdrv
+          confidence: 76
+        - value: huorong.sys
+          confidence: 86
+      paths:
+        - value: Huorong
+          confidence: 72
+  - id: cn-kingsoft-enterprise
+    vendor: 金山
+    product: 金山毒霸企业版
+    name_zh: 金山毒霸企业版
+    name_en: Kingsoft Enterprise Antivirus
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: [kingsoft, av]
+    indicators:
+      processes:
+        - value: KSafeSvc.exe
+          confidence: 96
+        - value: KSafe.exe
+          confidence: 90
+        - value: KXetray.exe
+          confidence: 84
+      services:
+        - value: KSafeSvc
+          confidence: 96
+        - value: KSafe
+          confidence: 94
+      installed_names:
+        - value: 金山毒霸企业版
+          confidence: 98
+        - value: Kingsoft Antivirus
+          confidence: 90
+      drivers:
+        - value: kxedevflt
+          confidence: 76
+        - value: ksmgr.sys
+          confidence: 84
+      paths:
+        - value: Kingsoft
+          confidence: 72
+  - id: cn-rising
+    vendor: 瑞星
+    product: 瑞星杀毒软件
+    name_zh: 瑞星
+    name_en: Rising Antivirus
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: [rising, av]
+    indicators:
+      processes:
+        - value: Rav.exe
+          confidence: 96
+        - value: RavTask.exe
+          confidence: 96
+        - value: RsTray.exe
+          confidence: 88
+        - value: RavMonD.exe
+          confidence: 90
+        - value: RisingSvc.exe
+          confidence: 84
+      services:
+        - value: Rising RealTime Monitor Service
+          confidence: 94
+        - value: RavTask
+          confidence: 96
+      installed_names:
+        - value: 瑞星杀毒软件
+          confidence: 98
+      drivers:
+        - value: rsvdrv
+          confidence: 76
+      paths:
+        - value: Rising
+          confidence: 72
+  - id: cn-jiangmin
+    vendor: 江民
+    product: 江民杀毒软件
+    name_zh: 江民
+    name_en: Jiangmin Antivirus
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: [jiangmin, av]
+    indicators:
+      processes:
+        - value: KVMonXP.exe
+          confidence: 96
+        - value: JMRaidService.exe
+          confidence: 94
+        - value: KVSrvXP.exe
+          confidence: 94
+        - value: KVCenter.exe
+          confidence: 84
+      services:
+        - value: Jiangmin KV Antivirus
+          confidence: 94
+        - value: JMRaidService
+          confidence: 96
+      installed_names:
+        - value: 江民杀毒软件
+          confidence: 98
+      drivers:
+        - value: kvfsf
+          confidence: 74
+      paths:
+        - value: Jiangmin
+          confidence: 72
+  - id: cn-antiy
+    vendor: 安天
+    product: 安天智甲
+    name_zh: 安天智甲
+    name_en: Antiy Smart Armor
+    type: EDR
+    deployment: both
+    region: cn
+    tags: [antiy, smart-armor, edr]
+    indicators:
+      processes:
+        - value: AntiyService.exe
+          confidence: 96
+        - value: AntiyAVL.exe
+          confidence: 94
+        - value: AVLSrv.exe
+          confidence: 92
+        - value: AATray.exe
+          confidence: 84
+      services:
+        - value: AntiyService
+          confidence: 96
+      installed_names:
+        - value: 安天智甲
+          confidence: 98
+        - value: Antiy
+          confidence: 90
+      drivers:
+        - value: antydrv
+          confidence: 76
+      paths:
+        - value: Antiy
+          confidence: 72
+  - id: cn-tencent-pc-manager-enterprise
+    vendor: 腾讯
+    product: 腾讯电脑管家企业版
+    name_zh: 腾讯电脑管家企业版
+    name_en: Tencent PC Manager Enterprise
+    type: AV
+    deployment: workstation
+    region: cn
+    tags: [tencent, pc-manager, av]
+    indicators:
+      processes:
+        - value: QQPCTray.exe
+          confidence: 92
+        - value: QQPCMgr.exe
+          confidence: 96
+        - value: TXPlatform.exe
+          confidence: 92
+        - value: TPHelper.exe
+          confidence: 88
+      services:
+        - value: QPCore
+          confidence: 92
+        - value: TencentAgentService
+          confidence: 96
+      installed_names:
+        - value: 腾讯电脑管家企业版
+          confidence: 98
+      drivers:
+        - value: tqmedrv
+          confidence: 80
+      paths:
+        - value: Tencent/QQPCMgr
+          confidence: 72
+  - id: cn-tencent-ioa
+    vendor: 腾讯
+    product: 腾讯 iOA 零信任
+    name_zh: 腾讯iOA零信任
+    name_en: Tencent iOA Zero Trust
+    type: Other
+    deployment: both
+    region: cn
+    tags: [tencent, ioa, zerotrust]
+    indicators:
+      processes:
+        - value: ioa.exe
+          confidence: 96
+        - value: iOA.exe
+          confidence: 96
+        - value: TencentZT.exe
+          confidence: 92
+        - value: ioadaemon.exe
+          confidence: 90
+      services:
+        - value: Tencent iOA
+          confidence: 96
+        - value: iOAService
+          confidence: 96
+      installed_names:
+        - value: 腾讯iOA
+          confidence: 98
+        - value: Tencent iOA
+          confidence: 96
+      drivers: []
+      paths:
+        - value: Tencent/iOA
+          confidence: 72
+  - id: cn-nsfocus-endpoint
+    vendor: 绿盟科技
+    product: 绿盟终端安全
+    name_zh: 绿盟终端安全
+    name_en: NSFOCUS Endpoint Security
+    type: EDR
+    deployment: both
+    region: cn
+    tags: [nsfocus, endpoint, edr]
+    indicators:
+      processes:
+        - value: NSFOCUSSvc.exe
+          confidence: 96
+        - value: NSFocusEDR.exe
+          confidence: 94
+        - value: NSFOCUSTray.exe
+          confidence: 84
+      services:
+        - value: NSFOCUS EPP Agent
+          confidence: 96
+        - value: NSFocusService
+          confidence: 96
+      installed_names:
+        - value: 绿盟终端安全
+          confidence: 98
+        - value: NSFOCUS Endpoint
+          confidence: 92
+      drivers:
+        - value: nsfepdrv
+          confidence: 76
+      paths:
+        - value: NSFOCUS
+          confidence: 72
+  - id: cn-topsec-endpoint
+    vendor: 天融信
+    product: 天融信终端安全
+    name_zh: 天融信终端安全
+    name_en: Topsec Endpoint Security
+    type: EDR
+    deployment: both
+    region: cn
+    tags: [topsec, endpoint, edr]
+    indicators:
+      processes:
+        - value: TopsecAgent.exe
+          confidence: 96
+        - value: TopSecEDR.exe
+          confidence: 92
+        - value: TopsecEDR.exe
+          confidence: 84
+      services:
+        - value: TopsecAgent
+          confidence: 96
+        - value: TopSecService
+          confidence: 96
+      installed_names:
+        - value: 天融信终端安全
+          confidence: 98
+        - value: Topsec Endpoint
+          confidence: 92
+      drivers:
+        - value: topsecdrv
+          confidence: 76
+      paths:
+        - value: Topsec
+          confidence: 72

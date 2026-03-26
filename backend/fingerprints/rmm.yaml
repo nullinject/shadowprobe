@@ -1,0 +1,164 @@
+group: rmm
+fingerprints:
+  - id: rmm-connectwise-automate
+    vendor: ConnectWise
+    product: ConnectWise Automate
+    name_zh: ConnectWise Automate
+    name_en: ConnectWise Automate
+    type: RMM
+    deployment: both
+    region: global
+    tags: [rmm, connectwise, labtech, non-security]
+    indicators:
+      processes:
+        - value: LTService.exe
+          confidence: 98
+        - value: LTSvc.exe
+          confidence: 92
+        - value: LTSvcMon.exe
+          confidence: 88
+      services:
+        - value: LTService
+          confidence: 98
+      installed_names:
+        - value: ConnectWise Automate Agent
+          confidence: 96
+        - value: LabTech
+          confidence: 92
+      drivers: []
+      paths:
+        - value: LabTech
+          confidence: 72
+  - id: rmm-kaseya-vsa
+    vendor: Kaseya
+    product: Kaseya VSA
+    name_zh: Kaseya VSA
+    name_en: Kaseya VSA
+    type: RMM
+    deployment: both
+    region: global
+    tags: [rmm, kaseya, non-security]
+    indicators:
+      processes:
+        - value: AgentMon.exe
+          confidence: 96
+        - value: KaseyaAgent.exe
+          confidence: 88
+        - value: KaseyaRemoteControlHost.exe
+          confidence: 90
+      services:
+        - value: Kaseya Agent Mon
+          confidence: 96
+      installed_names:
+        - value: Kaseya VSA
+          confidence: 96
+        - value: Kaseya Endpoint Agent
+          confidence: 92
+      drivers: []
+      paths:
+        - value: Kaseya
+          confidence: 72
+  - id: rmm-ninjarmm
+    vendor: NinjaOne
+    product: NinjaRMM
+    name_zh: NinjaRMM
+    name_en: NinjaRMM
+    type: RMM
+    deployment: both
+    region: global
+    tags: [rmm, ninjaone, non-security]
+    indicators:
+      processes:
+        - value: NinjaRMMAgent.exe
+          confidence: 98
+        - value: ninjarmm-agent.exe
+          confidence: 96
+        - value: ninjaone-agent
+          confidence: 92
+      services:
+        - value: NinjaRMMAgent
+          confidence: 98
+      installed_names:
+        - value: NinjaRMM Agent
+          confidence: 95
+        - value: NinjaOne Agent
+          confidence: 95
+      drivers: []
+      paths:
+        - value: NinjaRMMAgent
+          confidence: 72
+  - id: rmm-teamviewer
+    vendor: TeamViewer
+    product: TeamViewer
+    name_zh: TeamViewer
+    name_en: TeamViewer
+    type: RMM
+    deployment: both
+    region: global
+    tags: [rmm, remote-access, non-security, teamviewer]
+    indicators:
+      processes:
+        - value: TeamViewer.exe
+          confidence: 98
+        - value: TeamViewer_Service.exe
+          confidence: 96
+      services:
+        - value: TeamViewer
+          confidence: 96
+        - value: TeamViewer_Service
+          confidence: 94
+      installed_names:
+        - value: TeamViewer
+          confidence: 98
+      drivers: []
+      paths:
+        - value: TeamViewer
+          confidence: 72
+  - id: rmm-anydesk
+    vendor: AnyDesk
+    product: AnyDesk
+    name_zh: AnyDesk
+    name_en: AnyDesk
+    type: RMM
+    deployment: both
+    region: global
+    tags: [rmm, remote-access, non-security, anydesk]
+    indicators:
+      processes:
+        - value: AnyDesk.exe
+          confidence: 98
+      services:
+        - value: AnyDesk Service
+          confidence: 94
+      installed_names:
+        - value: AnyDesk
+          confidence: 98
+      drivers: []
+      paths:
+        - value: AnyDesk
+          confidence: 72
+  - id: rmm-solarwinds-nable
+    vendor: N-able
+    product: SolarWinds N-able
+    name_zh: SolarWinds N-able
+    name_en: SolarWinds N-able
+    type: RMM
+    deployment: both
+    region: global
+    tags: [rmm, nable, solarwinds, non-security]
+    indicators:
+      processes:
+        - value: NableAgent.exe
+          confidence: 98
+      services:
+        - value: N-able Agent
+          confidence: 94
+      installed_names:
+        - value: N-able Agent
+          confidence: 96
+        - value: SolarWinds N-able
+          confidence: 98
+      drivers: []
+      paths:
+        - value: N-able
+          confidence: 72

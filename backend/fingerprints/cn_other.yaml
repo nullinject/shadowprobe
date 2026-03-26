@@ -1,0 +1,87 @@
+group: cn_other
+fingerprints:
+  - id: cn-threatbook-onesensor
+    vendor: 微步在线
+    product: OneSensor
+    name_zh: 微步 OneSensor
+    name_en: ThreatBook OneSensor
+    type: Other
+    deployment: both
+    region: cn
+    tags: [threatbook, onesensor, threat-intel]
+    indicators:
+      processes:
+        - value: OneSensor.exe
+          confidence: 96
+        - value: tbsensor
+          confidence: 92
+        - value: tbagent.exe
+          confidence: 84
+      services:
+        - value: OneSensor
+          confidence: 96
+      installed_names:
+        - value: 微步 OneSensor
+          confidence: 98
+        - value: ThreatBook OneSensor
+          confidence: 96
+      drivers: []
+      paths:
+        - value: OneSensor
+          confidence: 76
+  - id: cn-qianxin-tianyan
+    vendor: 奇安信
+    product: 天眼
+    name_zh: 奇安信天眼
+    name_en: QiAnXin TianYan
+    type: Other
+    deployment: both
+    region: cn
+    tags: [qianxin, tianyan, ndr]
+    indicators:
+      processes:
+        - value: TianYanAgent.exe
+          confidence: 96
+        - value: QAXTianYan
+          confidence: 94
+        - value: QAXEye.exe
+          confidence: 84
+      services:
+        - value: QAXTianyan
+          confidence: 96
+      installed_names:
+        - value: 奇安信天眼
+          confidence: 98
+        - value: QiAnXin TianYan
+          confidence: 94
+      drivers: []
+      paths:
+        - value: TianYan
+          confidence: 76
+  - id: cn-guanxing-probe
+    vendor: 数字观星
+    product: 观星探针
+    name_zh: 数字观星
+    name_en: GuanXing Probe
+    type: Other
+    deployment: both
+    region: cn
+    tags: [guanxing, probe, ndr]
+    indicators:
+      processes:
+        - value: GuanXingProbe.exe
+          confidence: 90
+        - value: guanxing-probe
+          confidence: 92
+      services:
+        - value: GuanXingProbe
+          confidence: 88
+      installed_names:
+        - value: 数字观星
+          confidence: 98
+        - value: GuanXing
+          confidence: 92
+      drivers: []
+      paths:
+        - value: GuanXing
+          confidence: 76

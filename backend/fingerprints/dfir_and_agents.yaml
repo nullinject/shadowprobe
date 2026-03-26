@@ -1,0 +1,257 @@
+group: dfir_and_agents
+fingerprints:
+  - id: global-velociraptor
+    vendor: Velocidex
+    product: Velociraptor
+    name_zh: Velociraptor
+    name_en: Velociraptor
+    type: Other
+    deployment: both
+    region: global
+    tags: [dfir, velociraptor, hunt]
+    indicators:
+      processes:
+        - value: velociraptor.exe
+          confidence: 98
+        - value: velociraptor_service.exe
+          confidence: 94
+        - value: velociraptor
+          confidence: 96
+      services:
+        - value: Velociraptor
+          confidence: 96
+      installed_names:
+        - value: Velociraptor
+          confidence: 98
+      drivers: []
+      paths:
+        - value: Velociraptor
+          confidence: 74
+  - id: global-osquery
+    vendor: Meta/OSS
+    product: osquery
+    name_zh: osquery
+    name_en: osquery
+    type: Other
+    deployment: both
+    region: global
+    tags: [osquery, dfir, compliance]
+    indicators:
+      processes:
+        - value: osqueryd.exe
+          confidence: 96
+        - value: osqueryi.exe
+          confidence: 88
+        - value: osqueryd
+          confidence: 98
+        - value: osqueryi
+          confidence: 82
+      services:
+        - value: osqueryd
+          confidence: 98
+        - value: osqueryd.service
+          confidence: 98
+      installed_names:
+        - value: osquery
+          confidence: 96
+      drivers: []
+      paths:
+        - value: /var/osquery
+          confidence: 72
+  - id: global-wazuh
+    vendor: Wazuh
+    product: Wazuh Agent
+    name_zh: Wazuh Agent
+    name_en: Wazuh Agent
+    type: HIDS
+    deployment: both
+    region: global
+    tags: [wazuh, hids, siem]
+    indicators:
+      processes:
+        - value: wazuh-agent.exe
+          confidence: 96
+        - value: ossec-agent.exe
+          confidence: 92
+        - value: wazuh-agentd
+          confidence: 98
+        - value: wazuh-modulesd
+          confidence: 88
+      services:
+        - value: wazuh-agent
+          confidence: 98
+        - value: wazuh-agent.service
+          confidence: 98
+      installed_names:
+        - value: Wazuh Agent
+          confidence: 97
+      drivers: []
+      paths:
+        - value: /var/ossec
+          confidence: 76
+  - id: global-tanium
+    vendor: Tanium
+    product: Tanium Client
+    name_zh: Tanium Client
+    name_en: Tanium Client
+    type: Cloud_Agent
+    deployment: both
+    region: global
+    tags: [tanium, agent]
+    indicators:
+      processes:
+        - value: TaniumClient.exe
+          confidence: 98
+        - value: TaniumCX.exe
+          confidence: 90
+        - value: taniumclient
+          confidence: 96
+      services:
+        - value: Tanium Client
+          confidence: 97
+        - value: taniumclient.service
+          confidence: 96
+      installed_names:
+        - value: Tanium Client
+          confidence: 98
+      drivers: []
+      paths:
+        - value: Tanium
+          confidence: 72
+  - id: global-corelight-sensor
+    vendor: Corelight
+    product: Corelight Sensor
+    name_zh: Corelight 传感器
+    name_en: Corelight Sensor
+    type: Other
+    deployment: server
+    region: global
+    tags: [corelight, zeek, sensor]
+    indicators:
+      processes:
+        - value: zeek.exe
+          confidence: 92
+        - value: zeek
+          confidence: 96
+      services:
+        - value: zeek.service
+          confidence: 92
+      installed_names:
+        - value: Corelight
+          confidence: 94
+        - value: Zeek
+          confidence: 88
+      drivers: []
+      paths:
+        - value: Corelight
+          confidence: 72
+  - id: global-qualys-agent
+    vendor: Qualys
+    product: Qualys Cloud Agent
+    name_zh: Qualys Cloud Agent
+    name_en: Qualys Cloud Agent
+    type: VM_Scanner
+    deployment: both
+    region: global
+    tags: [qualys, scanner, agent]
+    indicators:
+      processes:
+        - value: QualysAgent.exe
+          confidence: 96
+        - value: qualys-cloud-agent.exe
+          confidence: 96
+        - value: qualys-cloud-agent
+          confidence: 96
+      services:
+        - value: QualysAgent
+          confidence: 96
+        - value: qualys-cloud-agent
+          confidence: 96
+      installed_names:
+        - value: Qualys Cloud Agent
+          confidence: 98
+      drivers: []
+      paths:
+        - value: Qualys
+          confidence: 72
+  - id: global-tenable-nessus-agent
+    vendor: Tenable
+    product: Nessus Agent
+    name_zh: Nessus Agent
+    name_en: Nessus Agent
+    type: VM_Scanner
+    deployment: both
+    region: global
+    tags: [tenable, nessus, scanner]
+    indicators:
+      processes:
+        - value: nessus-agent.exe
+          confidence: 96
+        - value: nessusd
+          confidence: 88
+        - value: nessuscli
+          confidence: 84
+      services:
+        - value: nessusagent
+          confidence: 96
+        - value: nessusagent.service
+          confidence: 96
+      installed_names:
+        - value: Nessus Agent
+          confidence: 98
+      drivers: []
+      paths:
+        - value: Tenable
+          confidence: 72
+  - id: global-rapid7-insight-agent
+    vendor: Rapid7
+    product: Insight Agent
+    name_zh: Insight Agent
+    name_en: Insight Agent
+    type: VM_Scanner
+    deployment: both
+    region: global
+    tags: [rapid7, insight-agent, scanner]
+    indicators:
+      processes:
+        - value: ir_agent.exe
+          confidence: 96
+        - value: insight-agent
+          confidence: 96
+      services:
+        - value: Rapid7 Insight Agent
+          confidence: 96
+        - value: insight-agent.service
+          confidence: 96
+      installed_names:
+        - value: Insight Agent
+          confidence: 98
+      drivers: []
+      paths:
+        - value: Rapid7
+          confidence: 72
+  - id: global-axonius-agent
+    vendor: Axonius
+    product: Axonius Agent
+    name_zh: Axonius Agent
+    name_en: Axonius Agent
+    type: VM_Scanner
+    deployment: both
+    region: global
+    tags: [axonius, asset, agent]
+    indicators:
+      processes:
+        - value: axonius-agent
+          confidence: 96
+        - value: axonius-agent.exe
+          confidence: 96
+      services:
+        - value: axonius-agent
+          confidence: 94
+      installed_names:
+        - value: Axonius Agent
+          confidence: 98
+      drivers: []
+      paths:
+        - value: Axonius
+          confidence: 72

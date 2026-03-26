@@ -1,0 +1,244 @@
+group: cn_server
+fingerprints:
+  - id: cn-aliyun-agent
+    vendor: 阿里云
+    product: 阿里云安全Agent
+    name_zh: 阿里云安全Agent
+    name_en: Alibaba Cloud Security Agent
+    type: Cloud_Agent
+    deployment: server
+    region: cn
+    tags: [aliyun, cloud, hids]
+    indicators:
+      processes:
+        - value: AliYunDun.exe
+          confidence: 96
+        - value: AliYunDun
+          confidence: 96
+        - value: AliYunDunMonitor
+          confidence: 94
+        - value: AliHids
+          confidence: 94
+      services:
+        - value: aliyun.service
+          confidence: 88
+        - value: aegis
+          confidence: 94
+      installed_names:
+        - value: 阿里云安全Agent
+          confidence: 98
+        - value: Alibaba Cloud Security Agent
+          confidence: 96
+      drivers: []
+      paths:
+        - value: /usr/local/aegis
+          confidence: 80
+  - id: cn-tencent-yunjing
+    vendor: 腾讯云
+    product: 云镜
+    name_zh: 腾讯云主机安全(YunJing)
+    name_en: Tencent Cloud Host Security YunJing
+    type: Cloud_Agent
+    deployment: server
+    region: cn
+    tags: [tencent-cloud, yunjing, cloud]
+    indicators:
+      processes:
+        - value: YDService.exe
+          confidence: 96
+        - value: YDService
+          confidence: 96
+        - value: YDLive.exe
+          confidence: 90
+      services:
+        - value: YDService
+          confidence: 96
+      installed_names:
+        - value: YunJing
+          confidence: 96
+        - value: 云镜
+          confidence: 98
+      drivers: []
+      paths:
+        - value: /usr/local/qcloud/YunJing
+          confidence: 82
+  - id: cn-huawei-hostguard
+    vendor: 华为云
+    product: HostGuard
+    name_zh: 华为云 HostGuard
+    name_en: Huawei Cloud HostGuard
+    type: Cloud_Agent
+    deployment: server
+    region: cn
+    tags: [huawei-cloud, hostguard, cloud]
+    indicators:
+      processes:
+        - value: hssagent
+          confidence: 96
+        - value: hostguard
+          confidence: 90
+      services:
+        - value: hssagent.service
+          confidence: 96
+        - value: hostguard
+          confidence: 96
+      installed_names:
+        - value: HostGuard
+          confidence: 96
+        - value: 华为云 HostGuard
+          confidence: 98
+      drivers: []
+      paths:
+        - value: HostGuard
+          confidence: 76
+  - id: cn-jdcloud-hids
+    vendor: 京东云
+    product: 京东云主机安全
+    name_zh: 京东云主机安全
+    name_en: JD Cloud Host Security
+    type: Cloud_Agent
+    deployment: server
+    region: cn
+    tags: [jdcloud, cloud, hids]
+    indicators:
+      processes:
+        - value: jcloud-hids
+          confidence: 96
+      services:
+        - value: jcloud-hids
+          confidence: 96
+      installed_names:
+        - value: 京东云主机安全
+          confidence: 98
+        - value: JD Cloud Host Security
+          confidence: 96
+      drivers: []
+      paths:
+        - value: jcloud-hids
+          confidence: 80
+  - id: cn-safedog
+    vendor: 安全狗
+    product: SafeDog
+    name_zh: 安全狗 SafeDog
+    name_en: SafeDog
+    type: HIDS
+    deployment: server
+    region: cn
+    tags: [safedog, server, hids]
+    indicators:
+      processes:
+        - value: SafeDogGuardCenter.exe
+          confidence: 96
+        - value: safedogguardcenter.exe
+          confidence: 96
+        - value: safedog_service
+          confidence: 92
+        - value: safedog
+          confidence: 92
+      services:
+        - value: SafeDogGuardCenter
+          confidence: 96
+        - value: safedog.service
+          confidence: 92
+        - value: safedog
+          confidence: 92
+      installed_names:
+        - value: 安全狗
+          confidence: 98
+        - value: SafeDog
+          confidence: 96
+      drivers: []
+      paths:
+        - value: SafeDog
+          confidence: 76
+  - id: cn-yunsuo
+    vendor: 云锁
+    product: YunSuo
+    name_zh: 云锁
+    name_en: YunSuo
+    type: HIDS
+    deployment: server
+    region: cn
+    tags: [yunsuo, server, hids]
+    indicators:
+      processes:
+        - value: yunsuo_agent_daemon
+          confidence: 96
+        - value: yunsuo_agent
+          confidence: 96
+        - value: yunsuosvc.exe
+          confidence: 92
+        - value: ysservice
+          confidence: 90
+      services:
+        - value: yunsuo
+          confidence: 96
+        - value: yunsuosvc
+          confidence: 94
+      installed_names:
+        - value: 云锁
+          confidence: 98
+        - value: YunSuo
+          confidence: 96
+      drivers: []
+      paths:
+        - value: YunSuo
+          confidence: 76
+  - id: cn-d-shield
+    vendor: D盾
+    product: D盾
+    name_zh: D盾
+    name_en: D Shield
+    type: HIDS
+    deployment: server
+    region: cn
+    tags: [dshield, server, hids]
+    indicators:
+      processes:
+        - value: d_safe.exe
+          confidence: 96
+        - value: D_Safe.exe
+          confidence: 96
+        - value: D_Safe_Manage.exe
+          confidence: 92
+      services:
+        - value: DShield
+          confidence: 92
+      installed_names:
+        - value: D盾
+          confidence: 98
+        - value: D Shield
+          confidence: 92
+      drivers: []
+      paths:
+        - value: DShield
+          confidence: 76
+  - id: cn-huweishen
+    vendor: 护卫神
+    product: 护卫神
+    name_zh: 护卫神
+    name_en: Huweishen
+    type: HIDS
+    deployment: server
+    region: cn
+    tags: [huweishen, server, hids]
+    indicators:
+      processes:
+        - value: HwsHostMaster.exe
+          confidence: 96
+        - value: HwsSrv.exe
+          confidence: 94
+        - value: HwsGuard.exe
+          confidence: 92
+      services:
+        - value: HWSGuard
+          confidence: 94
+      installed_names:
+        - value: 护卫神
+          confidence: 98
+        - value: Huweishen
+          confidence: 92
+      drivers: []
+      paths:
+        - value: Huweishen
+          confidence: 76

@@ -1,0 +1,614 @@
+group: global_av
+fingerprints:
+  - id: global-windows-defender
+    vendor: Microsoft
+    product: Windows Defender
+    name_zh: Windows Defender
+    name_en: Windows Defender
+    type: AV
+    deployment: both
+    region: global
+    tags: [microsoft, defender, av, endpoint]
+    indicators:
+      processes:
+        - value: MsMpEng.exe
+          confidence: 96
+        - value: MpCmdRun.exe
+          confidence: 88
+        - value: NisSrv.exe
+          confidence: 82
+      services:
+        - value: WinDefend
+          confidence: 98
+      installed_names:
+        - value: Windows Defender
+          confidence: 88
+        - value: Microsoft Defender Antivirus
+          confidence: 93
+      drivers:
+        - value: WdFilter
+          confidence: 90
+        - value: WdFilter.sys
+          confidence: 94
+        - value: WdNisDrv
+          confidence: 84
+      paths:
+        - value: Microsoft/Windows Defender
+          confidence: 72
+  - id: global-crowdstrike-falcon
+    vendor: CrowdStrike
+    product: CrowdStrike Falcon
+    name_zh: CrowdStrike Falcon
+    name_en: CrowdStrike Falcon
+    type: EDR
+    deployment: both
+    region: global
+    tags: [crowdstrike, falcon, sensor, edr]
+    indicators:
+      processes:
+        - value: CSFalconService.exe
+          confidence: 98
+        - value: CSFalconContainer.exe
+          confidence: 92
+        - value: FalconSensorMacOS
+          confidence: 82
+      services:
+        - value: CSFalconService
+          confidence: 98
+        - value: falcon-sensor.service
+          confidence: 95
+      installed_names:
+        - value: CrowdStrike Falcon Sensor
+          confidence: 96
+      drivers:
+        - value: csagent
+          confidence: 84
+        - value: csagent.sys
+          confidence: 88
+      paths:
+        - value: CrowdStrike
+          confidence: 70
+  - id: global-sentinelone
+    vendor: SentinelOne
+    product: SentinelOne Singularity
+    name_zh: SentinelOne Singularity
+    name_en: SentinelOne Singularity
+    type: EDR
+    deployment: both
+    region: global
+    tags: [sentinelone, edr, xdr, singularity]
+    indicators:
+      processes:
+        - value: SentinelAgent.exe
+          confidence: 98
+        - value: SentinelServiceHost.exe
+          confidence: 92
+        - value: SentinelCtl.exe
+          confidence: 86
+      services:
+        - value: SentinelAgent
+          confidence: 96
+        - value: sentinelone.service
+          confidence: 84
+      installed_names:
+        - value: Sentinel Agent
+          confidence: 95
+        - value: SentinelOne
+          confidence: 88
+      drivers:
+        - value: SentinelMonitor
+          confidence: 82
+        - value: sentinelmonitor.sys
+          confidence: 88
+      paths:
+        - value: SentinelOne
+          confidence: 70
+  - id: global-carbon-black
+    vendor: VMware
+    product: Carbon Black
+    name_zh: Carbon Black
+    name_en: Carbon Black
+    type: EDR
+    deployment: both
+    region: global
+    tags: [carbonblack, vmware, edr]
+    indicators:
+      processes:
+        - value: cb.exe
+          confidence: 94
+        - value: CbDefense.exe
+          confidence: 94
+        - value: repmgr.exe
+          confidence: 76
+        - value: RepMgr.exe
+          confidence: 84
+        - value: RepUtils.exe
+          confidence: 82
+      services:
+        - value: CbDefense
+          confidence: 95
+        - value: CarbonBlack
+          confidence: 94
+      installed_names:
+        - value: Carbon Black
+          confidence: 94
+        - value: VMware Carbon Black Cloud
+          confidence: 92
+      drivers:
+        - value: parity
+          confidence: 78
+        - value: cbk7.sys
+          confidence: 86
+      paths:
+        - value: CarbonBlack
+          confidence: 70
+  - id: global-cylance
+    vendor: BlackBerry
+    product: CylancePROTECT
+    name_zh: CylancePROTECT
+    name_en: CylancePROTECT
+    type: AV
+    deployment: both
+    region: global
+    tags: [blackberry, cylance, av]
+    indicators:
+      processes:
+        - value: CylanceSvc.exe
+          confidence: 98
+        - value: CylanceUI.exe
+          confidence: 80
+      services:
+        - value: CylanceSvc
+          confidence: 97
+      installed_names:
+        - value: CylancePROTECT
+          confidence: 97
+      drivers:
+        - value: CyOptics
+          confidence: 80
+      paths:
+        - value: Cylance
+          confidence: 70
+  - id: global-sophos
+    vendor: Sophos
+    product: Sophos Endpoint
+    name_zh: Sophos Endpoint
+    name_en: Sophos Endpoint
+    type: AV
+    deployment: both
+    region: global
+    tags: [sophos, av, endpoint]
+    indicators:
+      processes:
+        - value: SophosHealth.exe
+          confidence: 90
+        - value: SAVService.exe
+          confidence: 90
+        - value: SophosSafestore.exe
+          confidence: 86
+        - value: SophosFileScanner.exe
+          confidence: 88
+      services:
+        - value: Sophos Endpoint Defense Service
+          confidence: 96
+        - value: Sophos Agent
+          confidence: 94
+        - value: SntpService
+          confidence: 83
+      installed_names:
+        - value: Sophos Endpoint
+          confidence: 96
+        - value: Sophos Intercept X
+          confidence: 90
+      drivers:
+        - value: SAVOnAccess
+          confidence: 82
+        - value: savonaccess.sys
+          confidence: 88
+      paths:
+        - value: Sophos
+          confidence: 70
+  - id: global-eset
+    vendor: ESET
+    product: ESET Endpoint Security
+    name_zh: ESET Endpoint Security
+    name_en: ESET Endpoint Security
+    type: AV
+    deployment: both
+    region: global
+    tags: [eset, av]
+    indicators:
+      processes:
+        - value: ekrn.exe
+          confidence: 98
+        - value: egui.exe
+          confidence: 82
+      services:
+        - value: ekrn
+          confidence: 98
+      installed_names:
+        - value: ESET Endpoint
+          confidence: 95
+        - value: ESET Security
+          confidence: 90
+      drivers:
+        - value: ehdrv
+          confidence: 86
+        - value: eamonm.sys
+          confidence: 84
+      paths:
+        - value: ESET
+          confidence: 70
+  - id: global-symantec-sep
+    vendor: Broadcom
+    product: Symantec Endpoint Protection
+    name_zh: 赛门铁克终端防护
+    name_en: Symantec Endpoint Protection
+    type: AV
+    deployment: both
+    region: global
+    tags: [symantec, broadcom, sep, av]
+    indicators:
+      processes:
+        - value: ccSvcHst.exe
+          confidence: 98
+        - value: Smc.exe
+          confidence: 88
+        - value: SepMasterService.exe
+          confidence: 90
+      services:
+        - value: SepMasterService
+          confidence: 97
+      installed_names:
+        - value: Symantec Endpoint Protection
+          confidence: 97
+      drivers:
+        - value: symefasi
+          confidence: 84
+        - value: SRTSP.sys
+          confidence: 90
+        - value: symevent
+          confidence: 78
+      paths:
+        - value: Symantec Endpoint Protection
+          confidence: 70
+  - id: global-trellix-mcafee
+    vendor: Trellix
+    product: Trellix Endpoint Security
+    name_zh: Trellix 终端安全
+    name_en: Trellix Endpoint Security
+    type: AV
+    deployment: both
+    region: global
+    tags: [trellix, mcafee, endpoint, av]
+    indicators:
+      processes:
+        - value: mcshield.exe
+          confidence: 95
+        - value: mfevtps.exe
+          confidence: 90
+        - value: mfemms.exe
+          confidence: 88
+      services:
+        - value: McShield
+          confidence: 97
+        - value: McAfeeFramework
+          confidence: 94
+        - value: masvc
+          confidence: 84
+      installed_names:
+        - value: Trellix Endpoint Security
+          confidence: 95
+        - value: McAfee Endpoint Security
+          confidence: 94
+      drivers:
+        - value: mfehidk
+          confidence: 84
+        - value: mfehidk.sys
+          confidence: 88
+        - value: mfeavfk
+          confidence: 82
+      paths:
+        - value: McAfee
+          confidence: 70
+  - id: global-trend-micro
+    vendor: Trend Micro
+    product: Trend Micro Apex One
+    name_zh: 趋势科技 Apex One
+    name_en: Trend Micro Apex One
+    type: AV
+    deployment: both
+    region: global
+    tags: [trendmicro, apexone, av]
+    indicators:
+      processes:
+        - value: PccNTMon.exe
+          confidence: 94
+        - value: TMBMSRV.exe
+          confidence: 88
+        - value: Ntrtscan.exe
+          confidence: 96
+        - value: CoreServiceShell.exe
+          confidence: 86
+      services:
+        - value: ntrtscan
+          confidence: 97
+      installed_names:
+        - value: Trend Micro Apex One
+          confidence: 96
+        - value: OfficeScan Agent
+          confidence: 90
+      drivers:
+        - value: TmFilter
+          confidence: 90
+        - value: tmcomm
+          confidence: 82
+        - value: tmcomm.sys
+          confidence: 86
+      paths:
+        - value: Trend Micro
+          confidence: 70
+  - id: global-kaspersky
+    vendor: Kaspersky
+    product: Kaspersky Endpoint Security
+    name_zh: 卡巴斯基终端安全
+    name_en: Kaspersky Endpoint Security
+    type: AV
+    deployment: both
+    region: global
+    tags: [kaspersky, av]
+    indicators:
+      processes:
+        - value: avp.exe
+          confidence: 98
+        - value: avpui.exe
+          confidence: 90
+        - value: kavfs.exe
+          confidence: 86
+        - value: klnagent.exe
+          confidence: 80
+      services:
+        - value: AVP
+          confidence: 97
+        - value: klnagent
+          confidence: 82
+      installed_names:
+        - value: Kaspersky Endpoint Security
+          confidence: 97
+      drivers:
+        - value: klif
+          confidence: 86
+        - value: klif.sys
+          confidence: 90
+        - value: klhk
+          confidence: 82
+      paths:
+        - value: Kaspersky Lab
+          confidence: 70
+  - id: global-bitdefender
+    vendor: Bitdefender
+    product: Bitdefender Endpoint Security Tools
+    name_zh: Bitdefender 终端安全工具
+    name_en: Bitdefender Endpoint Security Tools
+    type: AV
+    deployment: both
+    region: global
+    tags: [bitdefender, best, av]
+    indicators:
+      processes:
+        - value: bdagent.exe
+          confidence: 95
+        - value: seccenter.exe
+          confidence: 88
+        - value: bdredline.exe
+          confidence: 92
+        - value: vsserv.exe
+          confidence: 90
+      services:
+        - value: EPSecurityService
+          confidence: 96
+        - value: BDREDLINE
+          confidence: 94
+        - value: VSSERV
+          confidence: 90
+      installed_names:
+        - value: Bitdefender Endpoint Security Tools
+          confidence: 98
+      drivers:
+        - value: gzflt
+          confidence: 82
+        - value: trufos
+          confidence: 80
+        - value: trufos.sys
+          confidence: 84
+      paths:
+        - value: Bitdefender
+          confidence: 70
+  - id: global-malwarebytes
+    vendor: Malwarebytes
+    product: Malwarebytes Endpoint Agent
+    name_zh: Malwarebytes 终端代理
+    name_en: Malwarebytes Endpoint Agent
+    type: AV
+    deployment: both
+    region: global
+    tags: [malwarebytes, av]
+    indicators:
+      processes:
+        - value: MBAMService.exe
+          confidence: 96
+        - value: mbam.exe
+          confidence: 88
+        - value: Malwarebytes.exe
+          confidence: 84
+      services:
+        - value: MBAMService
+          confidence: 97
+      installed_names:
+        - value: Malwarebytes Endpoint Agent
+          confidence: 95
+        - value: Malwarebytes
+          confidence: 88
+      drivers:
+        - value: MBAMChameleon
+          confidence: 80
+        - value: mbam.sys
+          confidence: 88
+      paths:
+        - value: Malwarebytes
+          confidence: 70
+  - id: global-webroot
+    vendor: Webroot
+    product: Webroot SecureAnywhere
+    name_zh: Webroot SecureAnywhere
+    name_en: Webroot SecureAnywhere
+    type: AV
+    deployment: both
+    region: global
+    tags: [webroot, av]
+    indicators:
+      processes:
+        - value: WRSA.exe
+          confidence: 98
+        - value: WRCoreService.exe
+          confidence: 90
+      services:
+        - value: WRSVC
+          confidence: 98
+      installed_names:
+        - value: Webroot SecureAnywhere
+          confidence: 97
+      drivers:
+        - value: WRkrn
+          confidence: 82
+      paths:
+        - value: Webroot
+          confidence: 70
+  - id: global-withsecure
+    vendor: WithSecure
+    product: WithSecure Elements Agent
+    name_zh: WithSecure Elements Agent
+    name_en: WithSecure Elements Agent
+    type: AV
+    deployment: both
+    region: global
+    tags: [withsecure, fsecure, av]
+    indicators:
+      processes:
+        - value: WithSecureHost.exe
+          confidence: 90
+        - value: fssm32.exe
+          confidence: 88
+        - value: fsgk32.exe
+          confidence: 88
+        - value: fsavd.exe
+          confidence: 90
+        - value: fshoster32.exe
+          confidence: 90
+      services:
+        - value: FSORSPClient
+          confidence: 94
+        - value: F-Secure Gatekeeper
+          confidence: 92
+      installed_names:
+        - value: WithSecure Elements Agent
+          confidence: 96
+        - value: F-Secure
+          confidence: 88
+      drivers:
+        - value: fsni
+          confidence: 78
+      paths:
+        - value: WithSecure
+          confidence: 70
+  - id: global-avast-business
+    vendor: Avast
+    product: Avast Business Antivirus
+    name_zh: Avast 商业版杀毒
+    name_en: Avast Business Antivirus
+    type: AV
+    deployment: workstation
+    region: global
+    tags: [avast, av]
+    indicators:
+      processes:
+        - value: AvastSvc.exe
+          confidence: 97
+        - value: aswEngSrv.exe
+          confidence: 88
+      services:
+        - value: Avast Antivirus
+          confidence: 94
+      installed_names:
+        - value: Avast Business Antivirus
+          confidence: 96
+      drivers:
+        - value: aswMonFlt
+          confidence: 82
+        - value: aswSP.sys
+          confidence: 88
+      paths:
+        - value: Avast Software
+          confidence: 70
+  - id: global-comodo
+    vendor: Comodo
+    product: Comodo Client Security
+    name_zh: Comodo 客户端安全
+    name_en: Comodo Client Security
+    type: AV
+    deployment: workstation
+    region: global
+    tags: [comodo, av]
+    indicators:
+      processes:
+        - value: cavwp.exe
+          confidence: 90
+        - value: cmdagent.exe
+          confidence: 98
+        - value: cis.exe
+          confidence: 82
+      services:
+        - value: CmdAgent
+          confidence: 98
+        - value: cmdAgent
+          confidence: 92
+      installed_names:
+        - value: Comodo Client Security
+          confidence: 96
+      drivers:
+        - value: inspect
+          confidence: 80
+        - value: inspect.sys
+          confidence: 86
+        - value: cmdguard
+          confidence: 82
+      paths:
+        - value: COMODO
+          confidence: 70
+  - id: global-g-data
+    vendor: G Data
+    product: G Data Endpoint Protection
+    name_zh: G Data 终端防护
+    name_en: G Data Endpoint Protection
+    type: AV
+    deployment: workstation
+    region: global
+    tags: [gdata, av]
+    indicators:
+      processes:
+        - value: AVKService.exe
+          confidence: 97
+        - value: AVKProxy.exe
+          confidence: 86
+      services:
+        - value: AVKService
+          confidence: 97
+      installed_names:
+        - value: G Data Endpoint Protection
+          confidence: 96
+      drivers:
+        - value: GDBehave
+          confidence: 80
+      paths:
+        - value: G DATA
+          confidence: 70

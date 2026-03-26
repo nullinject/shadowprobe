@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: shadowprobe-backend
+    environment:
+      DATABASE_URL: sqlite:////app/data/shadowprobe.db
+      FINGERPRINTS_DIR: /app/fingerprints
+      DATA_DIR: /app/data
+    volumes:
+      - ./backend/fingerprints:/app/fingerprints
+      - shadowprobe_data:/app/data
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: shadowprobe-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+
+volumes:
+  shadowprobe_data:
