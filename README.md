@@ -78,7 +78,7 @@ shadowprobe/
 ### 1. 克隆仓库或创建目录后进入项目
 
 ```bash
-git clone <your-repo-url> shadowprobe
+git clone https://github.com/nullinject/shadowprobe.git
 cd shadowprobe
 ```
 
